@@ -1,6 +1,6 @@
-# Hermes Calendar Site
+# yoryo-lab
 
-Sitio estático mínimo para cumplir enlaces públicos de Google OAuth de **Hermes Calendar**.
+Sitio estático mínimo para cumplir enlaces públicos de Google OAuth de **yoryo-lab**.
 
 Incluye:
 
@@ -21,7 +21,7 @@ Sin framework. Solo HTML + CSS. Compatible con GitHub Pages.
 
 ### Opción simple recomendada
 
-1. Crear un repositorio público nuevo en GitHub, por ejemplo `hermes-calendar-site`.
+1. Crear un repositorio público nuevo en GitHub, por ejemplo `yoryo-lab`.
 2. Subir estos archivos al branch `main`.
 3. En GitHub, abrir **Settings → Pages**.
 4. En **Build and deployment**, elegir **Deploy from a branch**.
@@ -31,15 +31,15 @@ Sin framework. Solo HTML + CSS. Compatible con GitHub Pages.
 6. Guardar.
 7. Esperar publicación.
 8. URL esperada:
-   - `https://TU-USUARIO.github.io/hermes-calendar-site/`
+   - `https://TU-USUARIO.github.io/yoryo-lab/`
 
 ### URLs útiles para Google OAuth
 
 Una vez publicado, usar enlaces como estos en OAuth consent screen:
 
-- Homepage: `https://TU-USUARIO.github.io/hermes-calendar-site/`
-- Privacy Policy: `https://TU-USUARIO.github.io/hermes-calendar-site/privacy.html`
-- Terms of Service: `https://TU-USUARIO.github.io/hermes-calendar-site/terms.html`
+- Homepage: `https://TU-USUARIO.github.io/yoryo-lab/`
+- Privacy Policy: `https://TU-USUARIO.github.io/yoryo-lab/privacy.html`
+- Terms of Service: `https://TU-USUARIO.github.io/yoryo-lab/terms.html`
 
 ## Nota
 
